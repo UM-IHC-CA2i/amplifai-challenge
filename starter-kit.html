@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Getting started - AMPLIFAI Challenge</title>
+    <title>2026 Starter Kit - AMPLIFAI Challenge</title>
     <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="assets/img/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="assets/img/favicon.png" />
@@ -124,73 +124,61 @@
     </div>
 
     <main class="container section-block">
-      <h1 class="display-font fw-bold mb-2">Getting started</h1>
+      <h1 class="display-font fw-bold mb-2">AMPLIFAI 2026 Starter Kit</h1>
       <p class="text-muted-amplifai mb-4">
-        Follow these steps to register, access the challenge data, and submit your model.
+        The 2026 challenge has concluded. Registration and official submissions are closed.
+        Researchers with dataset access can still evaluate their models locally.
       </p>
 
       <article class="rules-prose">
-        <h2 class="display-font h5">Step 1 - Register</h2>
+        <h2 class="display-font h5">1. Access the dataset</h2>
+        <p>
+          Find the released training and validation sets on
+          <a href="https://huggingface.co/datasets/UM-IHC-CA2i/AMPLIFAI" target="_blank" rel="noopener noreferrer"
+            >Hugging Face</a
+          >. The files are gated. For access or download questions, email <a href="mailto:amplifai@som.umaryland.edu">amplifai@som.umaryland.edu</a>.
+          See the <a href="data.html">Data page</a> for dataset details and the <a href="rules.html">terms and conditions</a> before reuse.
+          The held-out test set remains private.
+        </p>
+
+        <h2 class="display-font h5">2. Run a local evaluation</h2>
         <ol>
           <li>
-            Read the
-            <a href="rules.html">terms and conditions</a>.
+            Run your model on the released validation cases using the multiphase CT volumes and the supplied
+            target-lesion mask. Generate one LI-RADS category per case.
           </li>
           <li>
-            Create accounts on
-            <a href="https://www.codabench.org/competitions/14290/" target="_blank" rel="noopener noreferrer"
-              >Codabench</a
-            >
-            and
-            <a href="https://huggingface.co/datasets/UM-IHC-CA2i/AMPLIFAI" target="_blank" rel="noopener noreferrer"
-              >Hugging Face</a
-            >.
-          </li>
-          <li>
-            Register for the challenge by completing the
-            <a
-              href="https://forms.office.com/Pages/ResponsePage.aspx?id=pglwcd4gGkaIlAMSo5XKyWO--qpY16BHkqFYmo-jrRdURDM5R0c0VkZRMTM4S1lDQlo2MVZDT1VXTy4u"
-              target="_blank"
-              rel="noopener noreferrer"
-              >registration form</a
-            >.
+            Use the official
+            <a href="https://github.com/UM-IHC-CA2i/amplifai-codabench#quick-start" target="_blank" rel="noopener noreferrer"
+              >GitHub evaluation guide</a
+            > to format and score your predictions against the validation labels with <code>evaluate.py</code>.
+            See the <a href="faq.html#heading-run-validation-locally">FAQ</a> for notes on the original evaluation environment.
           </li>
         </ol>
+        <p>Local validation does not submit results to Codabench or use the private test set.</p>
 
-        <h2 class="display-font h5">Step 2 - Access data</h2>
+        <h2 class="display-font h5">3. View the 2026 results</h2>
         <p>
-          Download the training and validation data from
-          <a href="https://huggingface.co/datasets/UM-IHC-CA2i/AMPLIFAI" target="_blank" rel="noopener noreferrer"
-            >AMPLIFAI on Hugging Face</a
-          >. Approval will be communicated by email to your primary team contact.
-        </p>
-
-        <h2 class="display-font h5">Step 3 - Submit your model</h2>
-        <p>
-          Model submission is open for the <strong>evaluation phase</strong> on Codabench. This phase uses the private
-          test set and counts toward your official team limit of 5 entries and the final leaderboard.
-        </p>
-        <p>
-          This is separate from the earlier <strong>validation phase</strong>, which evaluated submissions on the 59
-          public validation cases and reported results on the validation leaderboard only.
-        </p>
-        <p>
-          For submission instructions, refer to the submission instruction
-          <a href="https://github.com/UM2ii/amplifai-codabench" target="_blank" rel="noopener noreferrer"
-            >repository</a
-          >
-          on GitHub.
-        </p>
-
-        <h2 class="display-font h5">Leaderboard</h2>
-        <p class="mb-0">
-          View rankings on the
+          See the <a href="index.html#challenge-at-a-glance">challenge results and awards</a> or visit the
           <a href="https://www.codabench.org/competitions/14290/" target="_blank" rel="noopener noreferrer"
-            >Results tab on Codabench</a
-          >. The validation leaderboard reflects validation-phase submissions; the official challenge leaderboard
-          reflects evaluation-phase submissions on the test set. Each team may submit up to <strong>5</strong> entries
-          during the evaluation phase.
+            >Codabench archive</a
+          > for the validation and final test leaderboards.
         </p>
+
+        <details class="mt-4">
+          <summary class="fw-semibold">Archive: how teams entered the 2026 challenge</summary>
+          <p class="mt-2">
+            Teams registered for the challenge and used Hugging Face for data access and Codabench for official submissions.
+            The validation phase used the 59 released validation cases. The later evaluation phase used the private test
+            set, allowed up to five entries per team, and determined the final leaderboard.
+          </p>
+          <p class="mb-0">
+            See the <a href="timeline.html">2026 timeline</a> and the
+            <a href="https://github.com/UM-IHC-CA2i/amplifai-codabench/blob/main/SUBMISSION_GUIDE.md"
+              target="_blank" rel="noopener noreferrer">original submission guide</a>
+            for the historical schedule, packaging instructions, and evaluation environment.
+          </p>
+        </details>
       </article>
     </main>
 
