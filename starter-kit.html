@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>2026 Starter Kit - AMPLIFAI Challenge</title>
+    <title>Access and Getting Started - AMPLIFAI Challenge</title>
     <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="assets/img/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="assets/img/favicon.png" />
@@ -124,24 +124,70 @@
     </div>
 
     <main class="container section-block">
-      <h1 class="display-font fw-bold mb-2">AMPLIFAI 2026 Starter Kit</h1>
+      <h1 class="display-font fw-bold mb-2">AMPLIFAI: Access and Getting Started</h1>
       <p class="text-muted-amplifai mb-4">
-        The 2026 challenge has concluded. Registration and official submissions are closed.
-        Researchers with dataset access can still evaluate their models locally.
+        The AMPLIFAI 2026 challenge has concluded. Registration and official submissions are closed.
+        We are preparing an expanded AMPLIFAI challenge for MICCAI 2027.
       </p>
 
       <article class="rules-prose">
-        <h2 class="display-font h5">1. Access the dataset</h2>
+        <section class="alert alert-warning mb-4" aria-labelledby="new-dataset-access">
+          <h2 class="display-font h5" id="new-dataset-access">New dataset access is currently closed</h2>
+          <p>
+            We are not currently offering new access to the AMPLIFAI 2026 dataset for projects outside the challenge.
+            We do not plan a separate re-release of the current dataset before the next challenge.
+          </p>
+          <p class="mb-0">
+            If you need a dataset for an immediate research project or course assignment, please use an alternative
+            dataset rather than submitting a new AMPLIFAI 2026 access request.
+          </p>
+        </section>
+
+        <h2 class="display-font h5" id="amplifai-2027">Looking ahead: AMPLIFAI 2027</h2>
         <p>
-          Find the released training and validation sets on
+          We are preparing an expanded dataset and challenge for MICCAI 2027, with an announcement anticipated in
+          Spring 2027. Participation requirements, access arrangements, and release dates will be announced on this
+          website and
           <a href="https://huggingface.co/datasets/UM-IHC-CA2i/AMPLIFAI" target="_blank" rel="noopener noreferrer"
-            >Hugging Face</a
-          >. The files are gated. For access or download questions, email <a href="mailto:amplifai@som.umaryland.edu">amplifai@som.umaryland.edu</a>.
-          See the <a href="data.html">Data page</a> for dataset details and the <a href="rules.html">terms and conditions</a> before reuse.
+            >Hugging Face</a>.
+        </p>
+        <p>
+          These plans are provisional. A future dataset release should not be interpreted as permission to publish
+          results before any applicable publication restrictions have ended.
+        </p>
+
+        <h2 class="display-font h5" id="existing-dataset-users">Already have dataset access?</h2>
+        <p>
+          Continue to follow the license and access terms applicable to the data you received. Review the
+          <a href="rules.html">Terms &amp; Conditions</a> before planning publications or releasing dataset-derived
+          benchmark materials. See the <a href="data.html">Data page</a> for dataset details.
+        </p>
+        <p>
+          We recommend running models locally rather than uploading AMPLIFAI images, lesion crops, or annotations
+          to externally hosted AI services. Do not assume that a provider's &ldquo;not used for training&rdquo; policy
+          resolves all applicable data-use requirements.
+        </p>
+        <p>
+          For questions about an existing approved account or the terms applicable to your project, contact
+          <a href="mailto:amplifai@som.umaryland.edu">amplifai@som.umaryland.edu</a>.
           The held-out test set remains private.
         </p>
 
-        <h2 class="display-font h5">2. Run a local evaluation</h2>
+        <h2 class="display-font h5">2026 results and technical reference</h2>
+        <p>
+          See the <a href="index.html#challenge-at-a-glance">challenge results and awards</a> or visit the
+          <a href="https://www.codabench.org/competitions/14290/" target="_blank" rel="noopener noreferrer"
+            >Codabench archive</a
+          > for the validation and final test leaderboards.
+        </p>
+
+        <details class="mt-4">
+          <summary class="fw-semibold">2026 technical reference for existing users</summary>
+          <p class="mt-2">
+            The following instructions are retained for previously approved users and do not provide new dataset
+            access or permission beyond the license and access terms applicable to those users.
+          </p>
+        <h2 class="display-font h5">Local evaluation</h2>
         <ol>
           <li>
             Run your model on the released validation cases using the multiphase CT volumes and the supplied
@@ -157,13 +203,7 @@
         </ol>
         <p>Local validation does not submit results to Codabench or use the private test set.</p>
 
-        <h2 class="display-font h5">3. View the 2026 results</h2>
-        <p>
-          See the <a href="index.html#challenge-at-a-glance">challenge results and awards</a> or visit the
-          <a href="https://www.codabench.org/competitions/14290/" target="_blank" rel="noopener noreferrer"
-            >Codabench archive</a
-          > for the validation and final test leaderboards.
-        </p>
+        </details>
 
         <details class="mt-4">
           <summary class="fw-semibold">Archive: how teams entered the 2026 challenge</summary>
